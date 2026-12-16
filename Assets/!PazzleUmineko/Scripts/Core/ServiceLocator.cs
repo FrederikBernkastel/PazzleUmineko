@@ -2,8 +2,6 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public interface IService { }
-
 public static partial class ServiceLocator
 {
     private static Dictionary<string, IService> _itemsNameMap;

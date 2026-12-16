@@ -296,16 +296,3 @@ public class UIParticleSystem : MaskableGraphic
             };
     }
 }
-
-public enum UIParticlesSortMode
-{
-    None = 0,
-    OldestInFront = 1,
-    YoungestInFront = 2
-}
-
-public enum UIParticleSystemRenderMode
-{
-    Billboard = 0,
-    StretchedBillboard = 1
-}
