@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c25cd2b32dba66c47b37adc1c4a1af5f, type: 3}
+  m_Name: Level_6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelSO
+  endImage: {fileID: 2800000, guid: e6834e947e6e1cf498c5fd509fe307e7, type: 3}
+  psdImage: {fileID: -8653719598885068355, guid: 160ee4d674a48d94e9e393d78090607c, type: 3}

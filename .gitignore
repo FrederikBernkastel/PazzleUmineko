@@ -1,0 +1,106 @@
+# ============================================================
+# PazzleUmineko — публичный снимок игрового кода (baseline)
+# В репозиторий входит ТОЛЬКО Assets/!PazzleUmineko/**
+# (без сторонних и тяжёлых ассетов).
+# ============================================================
+
+# ---------------- Unity: генерируемое ----------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ss]ceneBackups/
+/.utmp/
+
+# ---------------- IDE / генерация ----------------
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vsconfig
+
+# ---------------- Unity: прочее ----------------
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+# рантайм-сохранения и настройки (генерируются игрой)
+/[Aa]ssets/[Ss]aves/
+
+# ---------------- Исключения baseline: тяжёлое / сторонний арт ----------------
+/Assets/!PazzleUmineko/Textures/psd/
+/Assets/!PazzleUmineko/Textures/psd.meta
+/Assets/!PazzleUmineko/Textures/other/
+/Assets/!PazzleUmineko/Textures/other.meta
+/Assets/!PazzleUmineko/Textures/cg/
+/Assets/!PazzleUmineko/Textures/cg.meta
+/Assets/!PazzleUmineko/Meshes/Model6.vrm
+/Assets/!PazzleUmineko/Meshes/Model6.vrm.meta
+
+# сторонний арт в корне Textures
+/Assets/!PazzleUmineko/Textures/vecteezy_*
+/Assets/!PazzleUmineko/Textures/8316982701.png*
+/Assets/!PazzleUmineko/Textures/a0020859*.mp4*
+/Assets/!PazzleUmineko/Textures/congra.png*
+/Assets/!PazzleUmineko/Textures/different_*
+
+# Umineko-спрайты персонажей (чужой IP)
+/Assets/!PazzleUmineko/Textures/sprites/bea_*
+
+# ---------------- Вне baseline: стороннее в Assets ----------------
+/Assets/Kevin Iglesias/
+/Assets/Kevin Iglesias.meta
+/Assets/Sixpolys/
+/Assets/Sixpolys.meta
+/Assets/StarterAssets/
+/Assets/StarterAssets.meta
+/Assets/Samples/
+/Assets/Samples.meta
+/Assets/UI Toolkit/
+/Assets/UI Toolkit.meta
+/Assets/ProBuilder Data/
+/Assets/ProBuilder Data.meta
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
+/Assets/Plugins/
+/Assets/Plugins.meta
+/Assets/Settings/
+/Assets/Settings.meta
+/Assets/Editor/
+/Assets/Editor.meta
+/Assets/SceneTemplates/
+/Assets/SceneTemplates.meta
+/Assets/AddressableAssetsData/
+/Assets/AddressableAssetsData.meta
+/Assets/Resources/
+/Assets/Resources.meta
